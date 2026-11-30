@@ -1,0 +1,23 @@
+# Build outputs — never tracked
+Debug/
+Release/
+*.elf
+*.map
+*.list
+*.o
+*.d
+*.su
+
+# STM32CubeIDE / CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
