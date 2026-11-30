@@ -34,6 +34,20 @@ clock — that is expected, it is the same pin doing the work.
 
 [STM32 Nucleo L476RG - Driver 74HC595 (YouTube)](https://youtu.be/HXtUvZ7lHMo?si=_D_Z0N9rQbgwK0ES) — binary counter 0–255 on 8 LEDs.
 
+## Memory usage
+
+Measured with `arm-none-eabi-size Debug/04_driver_74HC595.elf`:
+
+```
+text  data  bss  dec   hex  filename
+ 928     0 1568 2496   9c0  Debug/04_driver_74HC595.elf
+```
+
+- Flash used (text + data): **928 bytes**, 0.09% of the 1 MB flash.
+- RAM used (data + bss): **1,568 bytes** — 28 bytes of real variables
+  (`.bss`) plus 1,536 bytes reserved by the linker script for stack
+  (1,024) and heap (512).
+
 ## Build
 
 Open this folder in STM32CubeIDE, build, and flash to the Nucleo-L476RG
