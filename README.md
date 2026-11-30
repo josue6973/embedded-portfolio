@@ -37,12 +37,6 @@ working demo on the board, and a commit.
 Build outputs (`Debug/`, `*.elf`, `*.map`, `*.o`) are not tracked — see
 [`.gitignore`](.gitignore).
 
-## Roadmap
-
-- A3/A4: more bare-metal peripherals (timers, ADC, UART, SPI/I2C) on the Nucleo-L476RG
-- P1: PID line follower (STM32 + QTR-8A + BTS7960)
-- B/C: FreeRTOS, ESP32 / ESP-IDF, bootloader/OTA
-
 ## Author
 
 **Josué Godínez Pérez**, mechatronics engineering student.
