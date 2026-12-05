@@ -7,6 +7,8 @@ Release/
 *.o
 *.d
 *.su
+*.bin
+sdkconfig.old
 
 # STM32CubeIDE / CMake generated files
 CMakeCache.txt

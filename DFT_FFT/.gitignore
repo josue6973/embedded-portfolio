@@ -1,0 +1,9 @@
+# Build artifacts (ESP-IDF & STM32CubeIDE CMake)
+build/
+Debug/
+Release/
+*.elf
+*.map
+*.bin
+sdkconfig.old
+EOF
